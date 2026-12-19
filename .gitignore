@@ -1,0 +1,27 @@
+# Entorno y Python
+.venv/
+__pycache__/
+*.py[cod]
+.env
+
+# Datos de trabajo
+input/
+temp/
+output/
+
+# Multimedia y subtítulos
+*.mp4
+*.mkv
+*.mov
+*.webm
+*.mp3
+*.wav
+*.ass
+*.srt
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
